@@ -33,3 +33,7 @@ def merge_sort4(m):
  last = merge_sort4(last)
  # Merge and return
  return list(merge(first, second, third, last))
+base.py:
+def merge_sort(m):
+"""Sort list m, using merge sort"""
+return m.sort() # TODO: Replace with actual implementation
